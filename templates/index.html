@@ -1,0 +1,248 @@
+{% extends 'base.html' %}
+
+{% block title %}Skill Cutz Barber College - Fargo ND | North Dakota's Premier Barber College{% endblock %}
+
+{% block description %}North Dakota's premier barber college with 100% graduation and placement rate. Comprehensive barbering education in Fargo, ND. Financial assistance, scholarships, and payment plans available. Start your barber career today!{% endblock %}
+
+{% block og_title %}Skill Cutz Barber College - Take Your Career to the Next Level{% endblock %}
+
+{% block og_description %}100% graduation & placement rate. Start your barbering career at North Dakota's premier barber college in Fargo. Apply today!{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Take Your Career to the Next Level</h1>
+            <p>North Dakota's Premier Barber College</p>
+            <p class="hero-tagline">"100% Graduation and Placement Rate"</p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('application') }}" class="btn btn-primary">Apply Now</a>
+                <a href="{{ url_for('program') }}" class="btn btn-outline">Our Program</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <div class="about-content">
+                    <h2>Start Your Barbering Career Today</h2>
+                    <p>Skill Cutz Barber College offers comprehensive barbering education with hands-on training from industry experts. Since 2017, we've maintained a 100% graduation and placement rate, preparing students for successful careers in the booming barbershop industry.</p>
+                    <p><strong>The modern-day barbershop trend is exploding across America.</strong> Looking for a career that is always in-demand with limitless earning potential? Partner with North Dakota's premier barber college to get the full barber experience.</p>
+                    <a href="{{ url_for('about') }}" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+            <div class="col col-12 col-6">
+                <div class="text-center">
+                    <img src="{{ url_for('static', filename='images/skill-cutz-barber-college-logo.png') }}" alt="Skill Cutz Barber College - North Dakota's Premier Barber College" style="max-width: 400px; width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What You'll Learn Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What You'll Learn</h2>
+            <p class="section-description">Comprehensive training in every aspect of barbering</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-6 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-cut" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Complete Barbering</h3>
+                        <p>Master cutting techniques, fades, tapers, and modern styles with hands-on training from industry experts.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-user-tie" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Grooming Excellence</h3>
+                        <p>Learn professional grooming, hot towel shaves, beard trimming, and client service excellence.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-store" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Business Skills</h3>
+                        <p>Build, run, and market your own brand and business. Learn entrepreneurship and client management.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-heart" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Client Service</h3>
+                        <p>Serve your clientele with passion. Develop relationships and create a loyal customer base.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="section" style="background: linear-gradient(135deg, var(--primary-red-dark) 0%, var(--primary-red) 100%); color: var(--primary-white);">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title" style="color: var(--primary-white);">Why Choose Skill Cutz?</h2>
+            <p class="section-description" style="color: rgba(255, 255, 255, 0.9);">Our track record speaks for itself</p>
+        </div>
+        
+        <div class="row text-center">
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-lg);">
+                    <div style="font-size: 4rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">100%</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs);">Graduation Rate</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9);">Every student completes our program</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-lg);">
+                    <div style="font-size: 4rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">100%</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs);">Placement Rate</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9);">Every graduate gets a job</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-lg);">
+                    <div style="font-size: 4rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">2017</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs);">Since</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9);">8+ years of proven results</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Student Services Section -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Affordable Student Services</h2>
+            <p class="section-description">Quality haircuts while our students learn - satisfaction guaranteed or it's free!</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-6 col-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h3>Fresh Cut</h3>
+                        <p>Includes hot towel treatment and shampoo</p>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--accent-red); margin-top: var(--space-md);">$12</div>
+                        <p style="font-size: 0.875rem; color: var(--accent-red); margin-top: var(--space-xs);"><strong>$10 on Tuesdays</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6 col-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h3>Veteran/Senior Cut</h3>
+                        <p>Discounted rate honoring veterans and seniors</p>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--accent-red); margin-top: var(--space-md);">$8</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6 col-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h3>Hot Towel Shave</h3>
+                        <p>Old-school straight-razor shave</p>
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--accent-red); margin-top: var(--space-md);">$12</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4">
+            <a href="https://book.squareup.com/appointments/" class="btn btn-primary">Book Student Services</a>
+        </div>
+    </div>
+</section>
+
+<!-- Financial Assistance Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <h2>Financial Assistance Available</h2>
+                <p>We believe in making barbering education accessible to everyone. That's why we offer multiple financial options to help you start your career:</p>
+                <ul style="list-style: none; padding: 0; margin: var(--space-lg) 0;">
+                    <li style="padding: var(--space-sm); margin-bottom: var(--space-sm); background: var(--primary-white); border-radius: var(--radius-md); border-left: 4px solid var(--accent-red);">
+                        <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-xs);"></i>
+                        <strong>Lending Options</strong> - Flexible payment plans
+                    </li>
+                    <li style="padding: var(--space-sm); margin-bottom: var(--space-sm); background: var(--primary-white); border-radius: var(--radius-md); border-left: 4px solid var(--accent-red);">
+                        <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-xs);"></i>
+                        <strong>Scholarships</strong> - Financial aid opportunities
+                    </li>
+                    <li style="padding: var(--space-sm); background: var(--primary-white); border-radius: var(--radius-md); border-left: 4px solid var(--accent-red);">
+                        <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-xs);"></i>
+                        <strong>Payment Plans</strong> - Affordable monthly options
+                    </li>
+                </ul>
+                <a href="{{ url_for('financing') }}" class="btn btn-primary">Explore Financing Options</a>
+            </div>
+            <div class="col col-12 col-6">
+                <div style="background: var(--primary-white); padding: var(--space-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                    <h3 style="color: var(--accent-red); margin-bottom: var(--space-md);">Ready to Start?</h3>
+                    <p style="font-size: 1.125rem; margin-bottom: var(--space-lg);">Join North Dakota's premier barber college and start building your future today.</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-graduation-cap" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            100% Graduation Rate
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-briefcase" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            100% Placement Rate
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-dollar-sign" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Financial Assistance Available
+                        </li>
+                        <li style="font-size: 1.125rem;">
+                            <i class="fas fa-certificate" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Industry Expert Instructors
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background: linear-gradient(135deg, var(--accent-red) 0%, var(--primary-red-dark) 100%); color: var(--primary-white);">
+    <div class="container">
+        <div class="text-center">
+            <h2 style="color: var(--primary-white); margin-bottom: var(--space-md);">Ready to Start Your Barber Career?</h2>
+            <p style="font-size: 1.25rem; margin-bottom: var(--space-xl); color: rgba(255, 255, 255, 0.95);">Apply today and take the first step toward a rewarding career in barbering. Join the industry with limitless earning potential.</p>
+            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                <a href="{{ url_for('application') }}" class="btn btn-outline" style="border-color: var(--primary-white); color: var(--primary-white);">Apply Now</a>
+                <a href="{{ url_for('contact') }}" class="btn btn-outline" style="border-color: var(--primary-white); color: var(--primary-white);">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

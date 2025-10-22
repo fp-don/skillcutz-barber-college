@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Page Not Found - Skill Cutz Barber College{% endblock %}
+
+{% block content %}
+<section class="section" style="min-height: 80vh; display: flex; align-items: center;">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-8" style="margin: 0 auto;">
+                <div style="text-align: center; padding: var(--space-3xl);">
+                    <div style="font-size: 8rem; font-weight: 800; color: var(--accent-red); line-height: 1; margin-bottom: var(--space-md);">404</div>
+                    <h1 style="margin-bottom: var(--space-md);">Page Not Found</h1>
+                    <p style="font-size: 1.25rem; margin-bottom: var(--space-xl); color: var(--primary-gray);">
+                        Sorry, the page you're looking for doesn't exist or has been moved.
+                    </p>
+                    <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                        <a href="{{ url_for('index') }}" class="btn btn-primary">Back to Home</a>
+                        <a href="{{ url_for('application') }}" class="btn btn-secondary">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

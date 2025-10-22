@@ -1,0 +1,143 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact - Skill Cutz Barber College Fargo ND | North Dakota's Premier Barber College{% endblock %}
+
+{% block description %}Contact Skill Cutz Barber College in Fargo, ND. Call (701) 532-1892 or visit 1700 32nd Ave S, Unit 2. Start your barbering career today!{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero" style="min-height: 50vh;">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>Get in touch to start your barbering career</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Information -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 style="color: var(--accent-red); margin-bottom: var(--space-md);">Get In Touch</h2>
+                        <p style="margin-bottom: var(--space-xl);">Have questions about our program? Want to schedule a tour? We'd love to hear from you!</p>
+                        
+                        <div style="margin-bottom: var(--space-xl);">
+                            <div style="display: flex; align-items: flex-start; gap: var(--space-md); margin-bottom: var(--space-lg);">
+                                <div style="font-size: 2rem; color: var(--accent-red); min-width: 40px;">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: var(--space-xs);">Address</h4>
+                                    <p>1700 32nd Ave S, Unit 2<br>Fargo, ND 58103</p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: flex-start; gap: var(--space-md); margin-bottom: var(--space-lg);">
+                                <div style="font-size: 2rem; color: var(--accent-red); min-width: 40px;">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: var(--space-xs);">Phone</h4>
+                                    <p><a href="tel:7015321892">(701) 532-1892</a></p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: flex-start; gap: var(--space-md); margin-bottom: var(--space-lg);">
+                                <div style="font-size: 2rem; color: var(--accent-red); min-width: 40px;">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: var(--space-xs);">Email</h4>
+                                    <p><a href="mailto:info@skillcutzcollege.com">info@skillcutzcollege.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; align-items: flex-start; gap: var(--space-md);">
+                                <div style="font-size: 2rem; color: var(--accent-red); min-width: 40px;">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 style="margin-bottom: var(--space-xs);">Hours</h4>
+                                    <p>Monday - Friday: 10:00am - 6:00pm<br>Saturday - Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 style="margin-bottom: var(--space-md);">Follow Us</h4>
+                            <div style="display: flex; gap: var(--space-md); flex-wrap: wrap;">
+                                <a href="https://www.facebook.com/SkillCutzBarbershopCollege/" class="btn btn-outline"><i class="fab fa-facebook-f"></i> Facebook</a>
+                                <a href="https://www.instagram.com/SkillCutzBarbershopCollege/" class="btn btn-outline"><i class="fab fa-instagram"></i> Instagram</a>
+                                <a href="https://www.youtube.com/channel/UCVnGWotvpgEEE2pV-K9BJgA" class="btn btn-outline"><i class="fab fa-youtube"></i> YouTube</a>
+                                <a href="https://twitter.com/skillcutzcollege" class="btn btn-outline"><i class="fab fa-twitter"></i> Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h3 style="color: var(--accent-red); margin-bottom: var(--space-sm);">Send Us a Message</h3>
+                        <p style="margin-bottom: var(--space-xl);">Fill out the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <form method="POST" action="{{ url_for('contact') }}">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Visit Our Campus</h2>
+            <p class="section-description">Located in the heart of Fargo, ND</p>
+        </div>
+        
+        <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2710.8!2d-96.7898!3d46.8772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52c8cb47c2e4f3f5%3A0x1234567890abcdef!2s1700%2032nd%20Ave%20S%2C%20Fargo%2C%20ND%2058103!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

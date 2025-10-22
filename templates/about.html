@@ -1,0 +1,180 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Skill Cutz Barber College | North Dakota's Premier Barber College Since 2017{% endblock %}
+
+{% block description %}Learn about Skill Cutz Barber College, North Dakota's premier barber college since 2017. 100% graduation and placement rate. Expert instructors provide comprehensive hands-on training in Fargo, ND.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero" style="min-height: 50vh;">
+    <div class="container">
+        <div class="hero-content">
+            <h1>About Us</h1>
+            <p>North Dakota's Premier Barber College Since 2017</p>
+        </div>
+    </div>
+</section>
+
+<!-- Mission Section -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <h2 style="color: var(--accent-red); margin-bottom: var(--space-md);">Our Mission</h2>
+                <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: var(--space-lg);">
+                    Partner with North Dakota's premier barber college to get the full barber experience and comprehensive training from industry experts. We're dedicated to preparing the next generation of professional barbers through hands-on education, business mentorship, and a commitment to excellence.
+                </p>
+                <p style="font-size: 1.125rem; line-height: 1.8;">
+                    <strong>The modern-day barbershop trend is exploding across America.</strong> We're here to equip you with the skills, knowledge, and confidence to succeed in this booming industry with limitless earning potential.
+                </p>
+            </div>
+            <div class="col col-12 col-6">
+                <img src="{{ url_for('static', filename='images/skill-cutz-will-dort-straight-razor.jpg') }}" alt="Professional barber training at Skill Cutz Barber College" style="width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Promise Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Promise to You</h2>
+            <p class="section-description">What makes Skill Cutz Barber College different</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-chalkboard-teacher" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Expert Instructors</h3>
+                        <p>Learn from industry professionals with years of hands-on experience in modern barbering techniques.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-hands-helping" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Hands-On Training</h3>
+                        <p>Get real experience working with actual clients in a professional barbershop environment.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-chart-line" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Business Education</h3>
+                        <p>Learn how to build, run, and market your own brand and barbershop business.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-medal" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Quality Guarantee</h3>
+                        <p>Every student service passes thorough instructor inspection before completion. Satisfaction guaranteed or it's free!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="section" style="background: linear-gradient(135deg, var(--primary-red-dark) 0%, var(--primary-red) 100%); color: var(--primary-white);">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-xl);">
+                    <div style="font-size: 5rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">100%</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs); font-size: 1.5rem;">Graduation Rate</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;">Every single student completes our comprehensive program</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-xl);">
+                    <div style="font-size: 5rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">100%</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs); font-size: 1.5rem;">Placement Rate</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;">Every graduate gets a job in the barbering industry</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div style="padding: var(--space-xl);">
+                    <div style="font-size: 5rem; font-weight: 800; color: var(--primary-white); margin-bottom: var(--space-sm);">2017</div>
+                    <h3 style="color: var(--primary-white); margin-bottom: var(--space-xs); font-size: 1.5rem;">Established</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem;">8+ years of proven results and successful graduates</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What You'll Learn Section -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What You'll Learn</h2>
+            <p class="section-description">Comprehensive barbering education that prepares you for success</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-6">
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: var(--space-md); margin-bottom: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-cut"></i> Complete Barbering Techniques</h4>
+                        <p style="margin: 0;">Master all cutting techniques, fades, tapers, and modern styles with precision and artistry.</p>
+                    </li>
+                    <li style="padding: var(--space-md); margin-bottom: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-spa"></i> Professional Grooming</h4>
+                        <p style="margin: 0;">Old-school straight-razor shaves, hot towel treatments, and beard trimming expertise.</p>
+                    </li>
+                    <li style="padding: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-users"></i> Client Service Excellence</h4>
+                        <p style="margin: 0;">Learn to serve your clientele with passion and build lasting customer relationships.</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="col col-12 col-6">
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: var(--space-md); margin-bottom: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-store"></i> Business Management</h4>
+                        <p style="margin: 0;">Build, run, and market your own barbershop brand. Learn entrepreneurship from the ground up.</p>
+                    </li>
+                    <li style="padding: var(--space-md); margin-bottom: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-bullhorn"></i> Marketing & Branding</h4>
+                        <p style="margin: 0;">Develop your personal brand and learn how to attract and retain loyal clients.</p>
+                    </li>
+                    <li style="padding: var(--space-md); background: var(--primary-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--accent-red);">
+                        <h4 style="color: var(--accent-red); margin-bottom: var(--space-xs);"><i class="fas fa-gavel"></i> State Licensing Prep</h4>
+                        <p style="margin: 0;">Comprehensive preparation to pass your state barber licensing exam with confidence.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section">
+    <div class="container">
+        <div class="text-center" style="background: var(--primary-white); padding: var(--space-3xl); border-radius: var(--radius-xl); box-shadow: var(--shadow-xl);">
+            <h2 style="color: var(--accent-red); margin-bottom: var(--space-md);">Ready to Start Your Journey?</h2>
+            <p style="font-size: 1.25rem; margin-bottom: var(--space-xl); max-width: 700px; margin-left: auto; margin-right: auto;">Join North Dakota's premier barber college and start building your future in the booming barbershop industry today.</p>
+            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                <a href="{{ url_for('application') }}" class="btn btn-primary" style="font-size: 1.125rem; padding: var(--space-md) var(--space-xl);">Apply Now</a>
+                <a href="{{ url_for('program') }}" class="btn btn-secondary" style="font-size: 1.125rem; padding: var(--space-md) var(--space-xl);">View Our Program</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

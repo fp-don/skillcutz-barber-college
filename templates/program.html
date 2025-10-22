@@ -1,0 +1,243 @@
+{% extends 'base.html' %}
+
+{% block title %}Barbering Program - Skill Cutz Barber College | Comprehensive Barber Training in Fargo ND{% endblock %}
+
+{% block description %}Comprehensive barbering program at Skill Cutz Barber College in Fargo, ND. Hands-on training, business education, and 100% placement rate. Learn from industry experts.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero" style="min-height: 50vh;">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Our Program</h1>
+            <p>Comprehensive Barbering Education</p>
+        </div>
+    </div>
+</section>
+
+<!-- Program Overview -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <h2 style="color: var(--accent-red); margin-bottom: var(--space-md);">Complete Barbering Program</h2>
+                <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: var(--space-lg);">
+                    Our comprehensive barbering program provides hands-on training in every aspect of professional barbering. You'll learn from industry experts in a real-world barbershop environment, preparing you for a successful career with limitless earning potential.
+                </p>
+                <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: var(--space-xl);">
+                    Unlike traditional schools, we focus on <strong>practical, hands-on experience</strong> combined with business education to ensure you're ready to succeed as both a barber and an entrepreneur.
+                </p>
+                <a href="{{ url_for('application') }}" class="btn btn-primary">Apply to Our Program</a>
+            </div>
+            <div class="col col-12 col-6">
+                <div style="background: var(--primary-white); padding: var(--space-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                    <h3 style="color: var(--accent-red); margin-bottom: var(--space-lg);">Program Highlights</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            100% Graduation Rate
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            100% Job Placement
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Hands-On Training
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Industry Expert Instructors
+                        </li>
+                        <li style="margin-bottom: var(--space-md); font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Business Education Included
+                        </li>
+                        <li style="font-size: 1.125rem;">
+                            <i class="fas fa-check-circle" style="color: var(--accent-red); margin-right: var(--space-sm);"></i>
+                            Financial Assistance Available
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Curriculum Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What You'll Learn</h2>
+            <p class="section-description">Complete barbering education from fundamentals to advanced techniques</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-4">
+                <div class="card">
+                    <div class="card-body">
+                        <i class="fas fa-cut" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Cutting & Styling</h3>
+                        <ul style="margin-top: var(--space-md);">
+                            <li>Classic haircuts & styles</li>
+                            <li>Modern fades & tapers</li>
+                            <li>Precision clipper work</li>
+                            <li>Scissor techniques</li>
+                            <li>Hair designs & patterns</li>
+                            <li>All hair types & textures</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div class="card">
+                    <div class="card-body">
+                        <i class="fas fa-spa" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Grooming Services</h3>
+                        <ul style="margin-top: var(--space-md);">
+                            <li>Straight-razor shaves</li>
+                            <li>Hot towel treatments</li>
+                            <li>Beard trimming & shaping</li>
+                            <li>Mustache styling</li>
+                            <li>Face & scalp massage</li>
+                            <li>Line-ups & edge-ups</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-4">
+                <div class="card">
+                    <div class="card-body">
+                        <i class="fas fa-store" style="font-size: 3rem; color: var(--accent-red); margin-bottom: var(--space-md);"></i>
+                        <h3>Business Skills</h3>
+                        <ul style="margin-top: var(--space-md);">
+                            <li>Shop management</li>
+                            <li>Marketing & branding</li>
+                            <li>Client relationships</li>
+                            <li>Social media presence</li>
+                            <li>Financial management</li>
+                            <li>Building your clientele</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Training Approach -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Training Approach</h2>
+            <p class="section-description">How we prepare you for success in the barbering industry</p>
+        </div>
+        
+        <div class="row">
+            <div class="col col-12 col-3">
+                <div style="text-align: center; padding: var(--space-lg);">
+                    <div style="width: 80px; height: 80px; background: var(--accent-red); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md);">
+                        <i class="fas fa-book" style="font-size: 2rem; color: var(--primary-white);"></i>
+                    </div>
+                    <h4>Fundamentals</h4>
+                    <p>Learn the theory and foundational skills of professional barbering.</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div style="text-align: center; padding: var(--space-lg);">
+                    <div style="width: 80px; height: 80px; background: var(--accent-red); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md);">
+                        <i class="fas fa-hands" style="font-size: 2rem; color: var(--primary-white);"></i>
+                    </div>
+                    <h4>Hands-On Practice</h4>
+                    <p>Practice your skills with real clients in a supervised environment.</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div style="text-align: center; padding: var(--space-lg);">
+                    <div style="width: 80px; height: 80px; background: var(--accent-red); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md);">
+                        <i class="fas fa-user-graduate" style="font-size: 2rem; color: var(--primary-white);"></i>
+                    </div>
+                    <h4>Master Skills</h4>
+                    <p>Refine your techniques under expert instruction to perfection.</p>
+                </div>
+            </div>
+            
+            <div class="col col-12 col-3">
+                <div style="text-align: center; padding: var(--space-lg);">
+                    <div style="width: 80px; height: 80px; background: var(--accent-red); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md);">
+                        <i class="fas fa-certificate" style="font-size: 2rem; color: var(--primary-white);"></i>
+                    </div>
+                    <h4>Get Licensed</h4>
+                    <p>Pass your state exam and launch your professional career.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Student Services -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col col-12 col-6">
+                <h2 style="color: var(--accent-red); margin-bottom: var(--space-md);">Real-World Experience</h2>
+                <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: var(--space-lg);">
+                    Our students provide affordable haircut services to the public while learning. This gives you invaluable hands-on experience working with real clients before you graduate.
+                </p>
+                <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: var(--space-xl);">
+                    <strong>Quality Guaranteed:</strong> Every student service passes thorough instructor inspection before the client leaves. Satisfaction guarantee or it's free!
+                </p>
+                <a href="https://book.squareup.com/appointments/" class="btn btn-primary">Book Student Services</a>
+            </div>
+            <div class="col col-12 col-6">
+                <div style="background: var(--primary-light-gray); padding: var(--space-xl); border-radius: var(--radius-lg); border: 2px solid var(--accent-red);">
+                    <h3 style="color: var(--accent-red); margin-bottom: var(--space-lg);">Student Services Pricing</h3>
+                    <div style="margin-bottom: var(--space-md); padding-bottom: var(--space-md); border-bottom: 2px solid var(--primary-white);">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4>Fresh Cut</h4>
+                            <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-red);">$12</span>
+                        </div>
+                        <p style="margin: var(--space-xs) 0 0 0;">Hot towel & shampoo included | <strong>$10 on Tuesdays</strong></p>
+                    </div>
+                    <div style="margin-bottom: var(--space-md); padding-bottom: var(--space-md); border-bottom: 2px solid var(--primary-white);">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4>Veteran/Senior Cut</h4>
+                            <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-red);">$8</span>
+                        </div>
+                        <p style="margin: var(--space-xs) 0 0 0;">Honoring those who serve</p>
+                    </div>
+                    <div style="margin-bottom: var(--space-md); padding-bottom: var(--space-md); border-bottom: 2px solid var(--primary-white);">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4>Line-Up</h4>
+                            <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-red);">$5</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4>Hot Towel Shave</h4>
+                            <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-red);">$12</span>
+                        </div>
+                        <p style="margin: var(--space-xs) 0 0 0;">Traditional straight-razor shave</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background: linear-gradient(135deg, var(--accent-red) 0%, var(--primary-red-dark) 100%); color: var(--primary-white);">
+    <div class="container">
+        <div class="text-center">
+            <h2 style="color: var(--primary-white); margin-bottom: var(--space-md);">Ready to Begin Your Training?</h2>
+            <p style="font-size: 1.25rem; margin-bottom: var(--space-xl); color: rgba(255, 255, 255, 0.95);">Apply today and start your journey toward a rewarding career in professional barbering.</p>
+            <a href="{{ url_for('application') }}" class="btn btn-outline" style="border-color: var(--primary-white); color: var(--primary-white); font-size: 1.125rem; padding: var(--space-md) var(--space-xl);">Apply Now</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
